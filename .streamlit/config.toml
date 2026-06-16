@@ -1,0 +1,5 @@
+# .streamlit/config.toml
+[server]
+maxUploadSize = 1024
+enableCORS = false
+enableXsrfProtection = false
